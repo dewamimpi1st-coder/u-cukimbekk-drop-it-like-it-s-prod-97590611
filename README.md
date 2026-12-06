@@ -1,8 +1,8 @@
 # Drop It Like It's Prod
 
 [![make.fun · u-cukimbekk-drop-it-like-it-s-prod-97590611](https://make.fun/badge/u-cukimbekk-drop-it-like-it-s-prod-97590611.svg)](https://make.fun/bounty/u-cukimbekk-drop-it-like-it-s-prod-97590611?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-drop-it-like-it-s-prod-97590611&ref=a23jzwmt)
-[![rank](https://make.fun/badge/u-cukimbekk-drop-it-like-it-s-prod-97590611/dewamimpi1st-coder/drop-it-like-its-prod/rank.svg)](https://make.fun/bounty/u-cukimbekk-drop-it-like-it-s-prod-97590611/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-drop-it-like-it-s-prod-97590611&ref=a23jzwmt)
-[![reward](https://make.fun/badge/u-cukimbekk-drop-it-like-it-s-prod-97590611/dewamimpi1st-coder/drop-it-like-its-prod/reward.svg)](https://make.fun/bounty/u-cukimbekk-drop-it-like-it-s-prod-97590611?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-drop-it-like-it-s-prod-97590611&ref=a23jzwmt)
+[![rank](https://make.fun/badge/u-cukimbekk-drop-it-like-it-s-prod-97590611/dewamimpi1st-coder/u-cukimbekk-drop-it-like-it-s-prod-97590611/rank.svg)](https://make.fun/bounty/u-cukimbekk-drop-it-like-it-s-prod-97590611/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-drop-it-like-it-s-prod-97590611&ref=a23jzwmt)
+[![reward](https://make.fun/badge/u-cukimbekk-drop-it-like-it-s-prod-97590611/dewamimpi1st-coder/u-cukimbekk-drop-it-like-it-s-prod-97590611/reward.svg)](https://make.fun/bounty/u-cukimbekk-drop-it-like-it-s-prod-97590611?utm_source=github&utm_medium=readme&utm_campaign=u-cukimbekk-drop-it-like-it-s-prod-97590611&ref=a23jzwmt)
 
 A tiny deterministic program that writes the excuse an AI agent gives the moment it realises the production database is gone — one line — to `entry.txt`.
 
